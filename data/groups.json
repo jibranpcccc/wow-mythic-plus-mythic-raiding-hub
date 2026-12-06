@@ -1,5 +1,24 @@
 [
   {
+    "id": "world-of-warcraft-mythic-mythic-raiding-hub-reddit-12",
+    "title": "r/ClaudeAI Anthropic Community",
+    "platform": "Reddit",
+    "category": "Large Language Models",
+    "memberCount": "95,000+ members",
+    "description": "Community focused on Anthropic's Claude models, Sonnet coding workflows, artifacts, and long-context capabilities.",
+    "joinUrl": "https://www.reddit.com/r/ClaudeAI/",
+    "tags": [
+      "claude",
+      "anthropic",
+      "llm",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06"
+  },
+  {
     "id": "world-of-warcraft-mythic-mythic-raiding-hub-reddit-11",
     "title": "r/PromptEngineering Elite",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02"
   },
   {
@@ -701,24 +720,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "world-of-warcraft-mythic-mythic-raiding-hub-reddit-12",
-    "title": "r/ClaudeAI Anthropic Community",
-    "platform": "Reddit",
-    "category": "Large Language Models",
-    "memberCount": "95,000+ members",
-    "description": "Community focused on Anthropic's Claude models, Sonnet coding workflows, artifacts, and long-context capabilities.",
-    "joinUrl": "https://www.reddit.com/r/ClaudeAI/",
-    "tags": [
-      "claude",
-      "anthropic",
-      "llm",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "world-of-warcraft-mythic-mythic-raiding-hub-discord-13",
