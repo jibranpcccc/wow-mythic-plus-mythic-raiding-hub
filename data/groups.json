@@ -1,5 +1,24 @@
 [
   {
+    "id": "world-of-warcraft-mythic-mythic-raiding-hub-forum-15",
+    "title": "PyTorch GitHub Discussions",
+    "platform": "GitHub",
+    "category": "Open Source AI",
+    "memberCount": "500,000+ members",
+    "description": "Official forum for open-source AI researchers, fine-tuning checkpoints, tokenizers, and PyTorch models.",
+    "joinUrl": "https://discuss.pytorch.org",
+    "tags": [
+      "huggingface",
+      "forum",
+      "transformers",
+      "pytorch"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09"
+  },
+  {
     "id": "world-of-warcraft-mythic-mythic-raiding-hub-discord-14",
     "title": "LangChain Official Discord",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08"
   },
   {
@@ -758,24 +777,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "world-of-warcraft-mythic-mythic-raiding-hub-forum-15",
-    "title": "PyTorch GitHub Discussions",
-    "platform": "GitHub",
-    "category": "Open Source AI",
-    "memberCount": "500,000+ members",
-    "description": "Official forum for open-source AI researchers, fine-tuning checkpoints, tokenizers, and PyTorch models.",
-    "joinUrl": "https://discuss.pytorch.org",
-    "tags": [
-      "huggingface",
-      "forum",
-      "transformers",
-      "pytorch"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "world-of-warcraft-mythic-mythic-raiding-hub-github-16",
