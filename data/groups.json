@@ -1,5 +1,24 @@
 [
   {
+    "id": "world-of-warcraft-mythic-mythic-raiding-hub-forum-18",
+    "title": "r/Python Developer Community",
+    "platform": "Reddit",
+    "category": "Data Science & AI",
+    "memberCount": "1,500,000+ members",
+    "description": "Global competitions, notebook implementations, and deep-dive methodology discussions for ML practitioners.",
+    "joinUrl": "https://www.reddit.com/r/Python/",
+    "tags": [
+      "kaggle",
+      "machine-learning",
+      "forum",
+      "competitions"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "world-of-warcraft-mythic-mythic-raiding-hub-forum-17",
     "title": "Kaggle Data & AI Discussions",
     "platform": "Forum",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -815,24 +834,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "world-of-warcraft-mythic-mythic-raiding-hub-forum-18",
-    "title": "r/Python Developer Community",
-    "platform": "Reddit",
-    "category": "Data Science & AI",
-    "memberCount": "1,500,000+ members",
-    "description": "Global competitions, notebook implementations, and deep-dive methodology discussions for ML practitioners.",
-    "joinUrl": "https://www.reddit.com/r/Python/",
-    "tags": [
-      "kaggle",
-      "machine-learning",
-      "forum",
-      "competitions"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "world-of-warcraft-mythic-mythic-raiding-hub-reddit-19",
